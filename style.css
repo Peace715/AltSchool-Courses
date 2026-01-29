@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    min-height: 100vh;
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(135deg, #c7d2fe, #e0f2fe);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #1f2937;
+    overflow-x: hidden;
+}
+
+.bg-shape {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(80px);
+    opacity: 0.6;
+    z-index: -1;
+}
+
+.shape-1 {
+    width: 300px;
+    height: 300px;
+    background: #60a5fa;
+    top: 100px;
+    left: 50px;
+}
+
+.shape-2 {
+    width: 350px;
+    height: 350px;
+    background: #a78bfa;
+    bottom: 100px;
+    right: 50px;
+}
+
+/* Header */
+.page-header {
+    text-align: center;
+    margin: 50px 20px 30px;
+}
+
+.page-header h1 {
+    font-size: 32px;
+    color: #1e3a8a;
+}
+
+.page-header p {
+    margin-top: 10px;
+    color: #475569;
+}
+
+/* Table Container */
+.table-container {
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+/* Glass Table */
+table {
+    width: 100%;
+    max-width: 960px;
+    border-collapse: collapse;
+    table-layout: fixed;
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.15);
+}
+
+/* Table Head */
+thead {
+    background: rgba(30, 58, 138, 0.6);
+    color: #ffffff;
+}
+
+thead th {
+    padding: 16px;
+    font-weight: 600;
+}
+
+/* Table Body */
+td {
+    padding: 15px;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* School Column */
+td.school {
+    text-align: left;
+    font-weight: 600;
+    color: #1e3a8a;
+}
+
+td.school i {
+    margin-right: 8px;
+    color: #2563eb;
+}
+
+/* Alternate Rows */
+.alt-row {
+    background: rgba(255, 255, 255, 0.18);
+}
+
+/* Borders */
+th, td {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Hover */
+tbody tr:hover {
+    background: rgba(255, 255, 255, 0.35);
+    transition: 0.3s ease;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    table {
+        font-size: 13px;
+    }
+
+    .page-header h1 {
+        font-size: 26px;
+    }
+}
